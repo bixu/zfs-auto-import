@@ -1,0 +1,3 @@
+zfs-import-watcher
+build/
+*.pkg
